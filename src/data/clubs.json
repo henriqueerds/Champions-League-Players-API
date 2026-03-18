@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Real Madrid"
+    },
+    {
+        "id": 2,
+        "name": "Barcelona"
+    },
+    {
+        "id": 3,
+        "name": "Bayern Munich"
+    },
+    {
+        "id": 4,
+        "name": "Liverpool"
+    },
+    {
+        "id": 5,
+        "name": "Manchester City"
+    }
+]
